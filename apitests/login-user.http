@@ -1,0 +1,10 @@
+###
+POST localhost:8080/login
+content-type: application/json
+
+{
+  "email": "bdc@test.com",
+  "password": "test123"
+}
+
+###

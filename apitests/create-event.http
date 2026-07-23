@@ -1,0 +1,15 @@
+###
+POST localhost:8080/events
+content-type: application/json
+authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImJkY0B0ZXN0LmNvbSIsImV4cCI6MTc0MDE3Mzg0MCwidXNlcklkIjoyfQ.3XGuBfd5FYC94uzn-1ViBm8H6kSeYHThCDZ8Vei6Vos
+
+
+
+{
+  "name": "Test event from bdc",
+  "description": "Another Test event",
+  "location": "Location ATL"
+
+}
+
+###

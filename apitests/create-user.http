@@ -1,0 +1,9 @@
+### POST a new user
+POST localhost:8080/signup
+content-type: application/json
+
+{
+  "email": "bdc@test.com",
+  "password": "test123"
+}
+###
